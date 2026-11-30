@@ -35,7 +35,6 @@
 
     #stuff for wm
     wofi
-    waybar
     feh
     grim #screenshot tool
     slurp #screenshot tool use together

@@ -22,7 +22,7 @@ cache_budget_mb = 512
 #type = "tile"
 #path = "/home/dexter/nixos-dotfiles/Wallpapers/wplaceJapan.tif"
 path = "/home/dexter/nixos-dotfiles/dotfiles/driftwm/shaders/parallax.glsl"
-texture = "/home/dexter/nixos-dotfiles/Wallpapers/stalker.jpg"
+texture = "/home/dexter/nixos-dotfiles/Wallpapers/nature_fields.jpg"
 type = "shader"
 
 [decorations]

@@ -94,10 +94,10 @@ disabled = true
 
 # >>> wal palette >>>
 [palettes.wal]
-bg0 = "#09141a"
-bg1 = "#316195"
-bg2 = "#93b5e5"
-bg3 = "#93b5e5"
-fg = "#c3c3c4"
-accent = "#acc7f2"
+bg0 = "#052f19"
+bg1 = "#349e6c"
+bg2 = "#3893e1"
+bg3 = "#3893e1"
+fg = "#c3c8c5"
+accent = "#bddbff"
 # <<< wal palette <<<

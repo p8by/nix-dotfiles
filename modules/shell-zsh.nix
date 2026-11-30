@@ -19,6 +19,10 @@
         ehost = "nvim ~/nixos-dotfiles/modules/hosts/nixos.nix";
       };
       initContent = ''
+      if [[ -r "$HOME/.cache/wal/sequences" ]]; then
+        cat "$HOME/.cache/wal/sequences"
+      fi
+
         eval "$(${pkgs.starship}/bin/starship init zsh)"
         fastfetch
       '';

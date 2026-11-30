@@ -1,9 +1,12 @@
 {
     "layer": "top",
     "position": "top",
+    "width": 700,
     "height": 30,
     "spacing": 4,
-
+    "margin-top": 6,
+    
+    
     "modules-left": ["custom/ip" , "network", "cava"],
     "modules-center": ["clock"],
     "modules-right": ["keyboard-state", "cpu", "memory", "pulseaudio", "pulseaudio#mic"],
@@ -11,14 +14,14 @@
     "custom/ip": {
         "exec": "ip route get 1.1.1.1 | awk '{print $7; exit}'",
         "interval": 30,
-        "format": "\uf0ac  {}",
+        "format": "inet  {}",
         "tooltip": false
     },
 
     "network": {
         "interval": 2,
-        "format": "\uea9a {bandwidthDownBytes}  \ueaa1 {bandwidthUpBytes}",
-        "tooltip-format": "{ifname}: {ipaddr}/{cidr}"
+        "format": "down {bandwidthDownBytes}  up {bandwidthUpBytes}",
+        "format": "down {bandwidthDownBytes:>11} up {bandwidthUpBytes:>11}",
     },
 
     "clock": {
@@ -28,12 +31,12 @@
     },
 
     "cpu": {
-        "format": "\uf4bc  {usage}%",
+        "format": "cpu  {usage}%",
         "interval": 6
     },
 
     "memory": {
-        "format": "\uefc5  {}%",
+        "format": "mem  {}%",
         "interval": 5
     },
     
@@ -64,15 +67,15 @@
     },
 
     "pulseaudio": {
-        "format": "\uf485  {volume}%",
-        "format-muted": "\uf466  Muted",
+        "format": "vol  {volume}%",
+        "format-muted": "Muted",
         "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
         "scroll-step": 5
     },
     "pulseaudio#mic": {
       "format": "{format_source}",
-      "format-source": "\uf130  {volume}%",
-      "format-source-muted": "\uf131  Muted",
+      "format-source": "mic  {volume}%",
+      "format-source-muted": "Muted",
       "on-click": "wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle",
       "on-scroll-up": "wpctl set-volume -l 1.0 @DEFAULT_AUDIO_SOURCE@ 5%+",
       "on-scroll-down": "wpctl set-volume @DEFAULT_AUDIO_SOURCE@ 5%-",
