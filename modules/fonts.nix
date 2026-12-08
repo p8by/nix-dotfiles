@@ -13,6 +13,7 @@
         dejavu_fonts
         liberation_ttf
         font-awesome
+        corefonts
       ];
 
       fontconfig.defaultFonts = {
@@ -22,5 +23,9 @@
         emoji     = [ "Noto Color Emoji" ];
       };
     };
+    systemd.tmpfiles.rules = [
+    "d /usr/share 0755 root root -"
+    "L+ /usr/share/fonts - - - - /run/current-system/sw/share/X11/fonts"
+    ];
   };
 }

@@ -32,6 +32,7 @@
     kitty
     imagemagick
     heroic
+    easyeffects
 
     #stuff for wm
     wofi

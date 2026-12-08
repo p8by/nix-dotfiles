@@ -14,6 +14,10 @@
     ##########################################################
     tag.url = "github:p8by/CLI-album-art-tagger";
     driftwm.url = "github:malbiruk/driftwm";
+    waybar-weather = {
+      url = "github:RiScj/waybar-weather";
+      flake = false;
+    };
   };
 
   outputs = inputs:
