@@ -188,7 +188,8 @@
         "import-tree": "import-tree",
         "nixpkgs": "nixpkgs_2",
         "nixpkgs-unstable": "nixpkgs-unstable",
-        "tag": "tag"
+        "tag": "tag",
+        "waybar-weather": "waybar-weather"
       }
     },
     "tag": {
@@ -207,6 +208,22 @@
       "original": {
         "owner": "p8by",
         "repo": "CLI-album-art-tagger",
+        "type": "github"
+      }
+    },
+    "waybar-weather": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1774359259,
+        "narHash": "sha256-bRjTqJ1fe5Fv5yMj65enM7AOly44RVpZAO6JqGUTTxw=",
+        "owner": "RiScj",
+        "repo": "waybar-weather",
+        "rev": "78a89ab511cece6b6e8c95b2023b59905fe12914",
+        "type": "github"
+      },
+      "original": {
+        "owner": "RiScj",
+        "repo": "waybar-weather",
         "type": "github"
       }
     }

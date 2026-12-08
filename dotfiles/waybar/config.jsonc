@@ -8,7 +8,7 @@
     
     
     "modules-left": ["custom/ip" , "network", "cava"],
-    "modules-center": ["clock"],
+    "modules-center": ["custom/weather","clock"],
     "modules-right": ["keyboard-state", "cpu", "memory", "pulseaudio", "pulseaudio#mic"],
 
     "custom/ip": {
@@ -80,5 +80,10 @@
       "on-scroll-up": "wpctl set-volume -l 1.0 @DEFAULT_AUDIO_SOURCE@ 5%+",
       "on-scroll-down": "wpctl set-volume @DEFAULT_AUDIO_SOURCE@ 5%-",
       "tooltip": false
+    },
+    "custom/weather": {
+      "exec": "waybar-weather",
+      "interval": "300",
+      "return-type": "json"
     }
 }

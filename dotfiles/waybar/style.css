@@ -24,11 +24,15 @@ window#waybar {
 #memory,
 #cava,
 #keyboard-state,
+#custom-weather,
 #custom-mic {
     padding: 0 8px;
     background-color: transparent;
     color: @color7;
     font-weight: normal;
+}
+tooltip {
+  font-size: 16px;
 }
 
 #pulseaudio.muted,
